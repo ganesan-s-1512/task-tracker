@@ -3,6 +3,10 @@ from flask import Flask, jsonify, request
 app = Flask(__name__)
 tasks = []
 
+@app.route("/")
+def home():
+    return "Task Tracker API is running"
+
 @app.route("/health")
 def health():
     return {"status": "ok"}
